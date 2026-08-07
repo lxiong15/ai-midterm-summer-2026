@@ -1,0 +1,12 @@
+{
+  "model": "nb",
+  "task": "imdb-sentiment",
+  "train_size": 5000,
+  "test_size": 5000,
+  "epochs": 1,
+  "num_parameters": 50000,
+  "train_seconds": 1.1200018750005256,
+  "test_accuracy": 0.8364,
+  "test_macro_f1": 0.8363207792571605,
+  "history": {}
+}

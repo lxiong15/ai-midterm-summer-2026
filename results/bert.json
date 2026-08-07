@@ -1,0 +1,23 @@
+{
+  "model": "bert",
+  "task": "imdb-sentiment",
+  "train_size": 5000,
+  "test_size": 5000,
+  "epochs": 3,
+  "num_parameters": 66955010,
+  "train_seconds": 1041.9959157090016,
+  "test_accuracy": 0.8958,
+  "test_macro_f1": 0.8957467516108528,
+  "history": {
+    "train_loss": [
+      0.4003862227201462,
+      0.19416992713212966,
+      0.08822199496030808
+    ],
+    "test_acc": [
+      0.8838,
+      0.8956,
+      0.8958
+    ]
+  }
+}

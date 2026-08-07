@@ -1,0 +1,12 @@
+{
+  "model": "logreg",
+  "task": "imdb-sentiment",
+  "train_size": 5000,
+  "test_size": 5000,
+  "epochs": 1,
+  "num_parameters": 50000,
+  "train_seconds": 1.1082949159990676,
+  "test_accuracy": 0.8502,
+  "test_macro_f1": 0.8501459026708642,
+  "history": {}
+}
