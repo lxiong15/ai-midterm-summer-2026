@@ -1,0 +1,17 @@
+# IMDB is re-downloaded by `datasets`, no need to commit it
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Hugging Face / matplotlib caches
+.cache/
+hf_cache/
+
+# Write-up and build plan are kept local, not published
+midterm.md
+midterm.docx
+AI_MIDTERM_PLAN.md
